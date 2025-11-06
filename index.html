@@ -168,7 +168,7 @@
     }
 
     function setZoom(z, cx, cy){
-      const min=0.4,max=4; z=Math.min(max,Math.max(min,z));
+      const min=0.1,max=3; z=Math.min(max,Math.max(min,z));
       if(state.photoImg){
         const prev=state.transform.scale; const k=z/prev;
         cx=cx||canvas.width/2; cy=cy||canvas.height/2;
